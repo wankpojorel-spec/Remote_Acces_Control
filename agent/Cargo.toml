@@ -1,0 +1,23 @@
+[package]
+name = "agent"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+common = { path = "../common" }
+webrtc = { workspace = true }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+uuid = { workspace = true }
+serde_json = { workspace = true }
+rfd = "0.14"
+enigo = "0.1.2"
+scrap = "0.5"
+image = "0.24"
+base64 = "0.22"
+
+# --- AJOUTE CES DEUX LIGNES ---
+tokio-tungstenite = "0.21"
+futures-util = "0.3"
+serde = { workspace = true, features = ["derive"] }
+# ------------------------------

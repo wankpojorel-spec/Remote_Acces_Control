@@ -1,0 +1,20 @@
+[workspace]
+members = [
+    "common",
+    "signaling_server",         # Vérifie si ton dossier s'appelle 'server' ou 'signaling_server'
+    "agent",
+    "client/src-tauri"
+, "agent_android"]
+resolver = "2"
+
+[workspace.dependencies]
+tokio = { version = "1.40", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+uuid = { version = "1.10", features = ["v4", "serde"] }
+webrtc = "0.10"
+axum = { version = "0.7", features = ["ws"] }
+tokio-tungstenite = "0.24"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1.0"

@@ -1,0 +1,19 @@
+[package]
+name = "signaling_server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# On récupère ce qui est dans le workspace
+axum = { workspace = true }
+tokio = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+common = { path = "../common" }
+
+# On ajoute explicitement futures ici
+futures = "0.3"
+tower-http = { version = "0.5", features = ["cors"] }

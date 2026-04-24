@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Remote Access Client</title>
+</head>
+<body>
+    <div style="text-align: center; padding: 20px;">
+        <h2>Remote Access Contrôl - Dashboard</h2>
+        
+        <button id="btn-start" style="padding: 10px 20px; cursor: pointer; background-color: #007bff; color: white; border: none; border-radius: 5px;">
+            Démarrer le Flux Live
+        </button>
+
+        <p id="status">Statut : Déconnecté</p>
+        
+        <div style="margin-top: 20px; border: 2px solid #333; min-height: 400px; background: #000;">
+            <img id="stream-viewer" style="width: 100%; height: auto;" src="" />
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

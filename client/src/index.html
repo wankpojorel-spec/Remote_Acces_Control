@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberAudit PME - Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    #screen-view {
+      cursor: crosshair;
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+  <nav class="bg-gray-800 p-4 shadow-lg flex justify-between items-center">
+    <h1 class="text-xl font-bold text-blue-400">CyberAudit PME - Remote Control</h1>
+    <button id="start-btn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full transition duration-300 shadow-md">
+      Démarrer la session
+    </button>
+  </nav>
+
+  <main class="flex flex-col items-center justify-center p-6">
+    <div class="relative bg-black rounded-lg border-4 border-gray-700 overflow-hidden shadow-2xl">
+      <img id="screen-view" src="" alt="En attente du flux..." class="min-w-[800px] min-h-[450px]" />
+      
+      <div id="status-overlay" class="absolute inset-0 flex items-center justify-center bg-black bg-opacity-50 text-gray-400">
+        Cliquez sur "Démarrer" pour recevoir l'image
+      </div>
+    </div>
+
+    <div class="mt-4 text-gray-400 text-sm italic">
+      Astuce : Cliquez directement sur l'image pour contrôler la souris distante.
+    </div>
+  </main>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

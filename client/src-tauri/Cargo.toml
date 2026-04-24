@@ -1,0 +1,22 @@
+[package]
+name = "client"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# On enlève "shell-open" qui n'existe plus sous ce nom en v2
+tauri = { version = "2.0.0", features = ["custom-protocol"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+tokio-tungstenite = "0.21"
+futures-util = "0.3"
+uuid = { version = "1", features = ["v4"] }
+base64 = "0.21"
+common = { path = "../../common" }
+
+[build-dependencies]
+tauri-build = { version = "2.0.0", features = [] }
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
